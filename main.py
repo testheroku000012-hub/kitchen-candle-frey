@@ -5,7 +5,7 @@ import os
 RECIPE = (
     "Cast-Iron Seasoning Night — an original inspired-by blend from the public "
     "notes only, for after the pan is oiled and the kitchen cools.\n"
-    "Weigh 170 g soy-coconut wax. Fragrance is 15.3 g (9% load): rich mahogany "
+    "Weigh 170 g soy-coconut wax. Fragrance is 15.3 g (9% of the wax weight): rich mahogany "
     "5.1 g, black teakwood 5.1 g, dark oak 3.4 g, frosted lavender 1.7 g — the "
     "woods carry the warm, seasoned depth; lavender is just cold air at the "
     "window. Total pour 185.3 g into a 240 ml black tin, 80 mm wide, with a "
